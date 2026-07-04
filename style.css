@@ -1,0 +1,44 @@
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    padding: 40px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Heading Style */
+h1 {
+    color: #1a252f;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+/* Paragraph Style */
+p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+/* Skills Section Style */
+section {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+/* Sub header Style */
+h2 {
+    color: #2c3e50;
+    margin-top: 0;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+ul {
+    padding-left: 20px;
+}
+li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
